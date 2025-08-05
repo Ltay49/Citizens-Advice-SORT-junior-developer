@@ -1,0 +1,44 @@
+.footerContainer{
+    width:100vw;
+    padding: 10;
+    justify-content: center;
+    align-content: center;
+    display: flex;
+    background-color: rgb(211, 233, 253);
+}
+.logoBox{
+    align-content: center;
+    padding: 10;
+    width: 250;
+}
+.logoImage{
+    height: auto;
+    min-width: 100;
+}
+.footerBox{
+    display: flex;
+    flex-direction:row ;
+    border-color: black;
+    width: 80%;
+}
+.textBox{
+    align-content: center;
+    justify-content: center;
+}
+.copyriteText{
+    color: rgb(49, 49, 49);
+    font-size: 14px;
+}
+
+@media screen and (max-width: 1030px) {
+    .footerBox{
+        flex-direction:column ;
+    }
+.copyriteText{
+    font-size: 13px;
+}
+.logoImage{
+    height: auto;
+    width: 40;
+}
+}

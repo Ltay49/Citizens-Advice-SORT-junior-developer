@@ -1,14 +1,17 @@
-import json
 from fastapi import FastAPI
-from models import Data
-from pathlib import Path
-
+from services import get_all_processed_data
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
-@app.get("/data", response_model=list[Data])
-def get_data() -> list[Data]:
-    data = Path("data/mock.json").read_text()
-    list_of_data = [Data.model_validate(item) for item in json.loads(data)]
-    return list_of_data
+@app.get("/data")
+def get_data():
+    return get_all_processed_data()

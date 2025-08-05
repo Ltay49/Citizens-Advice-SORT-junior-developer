@@ -1,0 +1,15 @@
+.errorBox{
+    display: flex;
+    justify-content: center;
+    padding: 100;
+    }
+    .errorMessage{
+      font-size: 20;
+      color: black;
+    }
+    .errorLinkText{
+      font-size: 20;
+      color: black;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
